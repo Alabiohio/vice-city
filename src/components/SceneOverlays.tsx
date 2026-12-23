@@ -63,7 +63,7 @@ export const SceneOverlays: React.FC<SceneOverlaysProps> = React.memo(({
         className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center transition-none"
       >
         <p className="mb-3 text-xs font-medium tracking-[0.42em] text-[#ffcf9e] uppercase">
-          Grand Theft Auto VI · Fan Tribute
+          Grand Theft Auto VI
         </p>
         <h1
           className="font-display vc-title-gradient text-[clamp(4.4rem,15vw,12rem)] leading-[0.83] font-black tracking-tight uppercase drop-shadow-[0_14px_40px_rgba(0,0,0,0.65)]"
