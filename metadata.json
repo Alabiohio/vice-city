@@ -1,0 +1,6 @@
+{
+  "name": "Vice City — The GTA VI Experience",
+  "description": "An interactive, scroll-driven 3D cinematic journey through Vice City featuring atmospheric shaders, procedural architecture, sports cars, rain-soaked police pursuits, and synchronized audio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
